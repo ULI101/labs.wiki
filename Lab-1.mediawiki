@@ -1,8 +1,5 @@
 =USING YOUR MATRIX SERVER ACCOUNT=
-<br>
 ===Main Objectives of this Practice Tutorial===
-
-
 :* Learn how to access your '''Matrix''' server account from a '''remote''' computer.
 
 :* Learn several ways to '''exit''' your Matrix Linux Account session.
@@ -18,7 +15,6 @@
 :* Perform '''LINUX PRACTICE QUESTIONS''' for additional practice<br><br>
 
 ===Tutorial Reference Material===
-
 {|width="100%" cellspacing="0" cellpadding="10"
 
 |- valign="top"
