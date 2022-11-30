@@ -91,49 +91,24 @@ For example, if your Seneca user ID was _mkhan_ then you would display the pathn
 
 1. Issue the following Linux command to create the acp100xx and xyz100xx directories: `mkdir /home/your-seneca-id/acp100xx /home/your-seneca-id/xyz100xx` NOTE: You can create multiple directories by issuing the mkdir command with multiple arguments.
 
-Issue the following Linux command to confirm that those directories have been created:
-ls -ld /home/your-seneca-id/acp100xx /home/your-seneca-id/xyz100xx
+1. Issue the following Linux command to confirm that those directories have been created: `ls -ld /home/your-seneca-id/acp100xx /home/your-seneca-id/xyz100xx` Using a FULL pathname starting from the root directory (i.e. /) requires is a LOT of typing! Since we are already located in our home directory, we don't have to start from the root directory. This is called a "relative" pathname.
 
-Using a FULL pathname starting from the root directory (i.e. /) requires is a LOT of typing!.
-Since we are already located in our home directory, we don't have to start from
-the root directory. This is called a "relative" pathname.
+1. We will now create the subdirectories that are contained in the uli101xx directory. Issue the following Linux command to move to the uli101xx directory using a relative pathname: `cd uli101xx`
 
-We will now create the subdirectories that are contained in the uli101xx directory.
-Issue the following Linux command to move to the uli101xx directory using a relative pathname:
-cd uli101xx
+1. Issue a Linux command to confirm that your current location is in the uli101xx directory. You should know how to issue this command from a previous tutorial.
 
-Issue a Linux command to confirm that your current location is in the uli101xx directory.
-You should know how to issue this command from a previous tutorial.
+1. Issue the following Linux command to create the directories called notes, tutorials and samples: `mkdir notes tutorials samples`
 
-Issue the following Linux command to create the directories called notes, tutorials and samples:
-mkdir notes tutorials samples
+1. Issue a Linux command to confirm that those directories have been created (you should already know how to do this).
 
-Issue a Linux command to confirm that those directories have been created
-(you should already know how to do this).
+1. There are better ways to create the same directory structure without using the cd command. Issuing the cd command prior to issuing other commands indicates to others that you are a novice or "newbie". You can actually lose marks on quizzes or tests if you issue multiple Linux commands to performed tasks that can be performed using a single Linux command with pathnames. Issue the following Linux command to return to your home directory: `cd`
 
-There are better ways to create the same directory structure without using the cd command.
+1. Issue a Linux command to confirm that you are now located in your home directory.
 
-Issuing the cd command prior to issuing other commands indicates to others that you are a novice or "newbie".
-You can actually lose marks on quizzes or tests if you issue multiple Linux commands to performed tasks that can be performed
-using a single Linux command with pathnames.
+1. Although we will teach you how to remove directories and their contents in another investigation, let's remove the created directory structure' and recreate the same directory structure using just one command using pathnames. Issue the following Linux command to remove all of the directories that you have created: `rm -r uli101xx acp100xx xyz100xx`
 
-Issue the following Linux command to return to your home directory: cd
+1. Issue a Linux command to confirm that the uli101xx, acp100xx and xyz100xx directories have been removed.
 
-Issue a Linux command to confirm that you are now located in your home directory.
+1. Issue the following single Linux command to create the entire directory structure: `mkdir -p uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx` _(NOTE: The -p option allows "parent" directories to be automatically created first to then create their subdirectories.)_
 
-Although we will teach you how to remove directories and their contents in another investigation,
-let's remove the created directory structure' and recreate the same directory structure
-using just one command using pathnames.
-
-Issue the following Linux command to remove all of the directories that you have created:
-rm -r uli101xx acp100xx xyz100xx
-
-Issue a Linux command to confirm that the uli101xx, acp100xx and xyz100xx directories have been removed.
-
-Issue the following single Linux command to create the entire directory structure:
-mkdir -p uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx
-
-NOTE: The -p option allows "parent" directories to be automatically created first to then create their subdirectories.
-
-Issue the following Linux command to confirm that all of the directories have been created:
-ls -ld uli101xx/ uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx
+1. Issue the following Linux command to confirm that all of the directories have been created: `ls -ld uli101xx/ uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx`
