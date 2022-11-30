@@ -16,6 +16,8 @@
 To better organize files (eg. text, images, documents, spreadsheets, programs) within your Matrix account, they should be stored in directories. To further organize many files, directories
 may contain sub-directories.
 
+
+
 The Unix/Linux file system is hierarchical, like other operating systems such as Windows, Mac OSX, etc. In Unix / Linux (as opposed to MS Windows), there are no drive letters (such as C:, or D:).
 All files and directories appear under a single ancestor directory called the "root directory".
 
@@ -30,8 +32,6 @@ A pathname points to a file system location by following the directory tree hier
 
 The following table displays and defines commonly used directories (listed by directory pathname) for ALL Unix / Linux Filesystems:
 
-
-
 | Directory Pathname | Purpose | 
 | ------------- | ------------- |
 | / | Root directory (ancestor to all directories) |
@@ -44,3 +44,7 @@ The following table displays and defines commonly used directories (listed by di
 | /var | Dynamic files (log and mail files) |
 | /tmp , /var/tmp | Temporary files for programs |
 | /dev | Device driver files (terminals, printers, etc.) |
+
+When you log into your Matrix account, you are automatically directed to your home directory.
+
+This directory is where the user can store files, and create subdirectories to organize their files.
