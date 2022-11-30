@@ -112,3 +112,20 @@ For example, if your Seneca user ID was _mkhan_ then you would display the pathn
 1. Issue the following single Linux command to create the entire directory structure: `mkdir -p uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx` _(NOTE: The -p option allows "parent" directories to be automatically created first to then create their subdirectories.)_
 
 1. Issue the following Linux command to confirm that all of the directories have been created: `ls -ld uli101xx/ uli101xx/notes uli101xx/tutorials uli101xx/samples acp100xx xyz100xx`
+
+### Running a Shell Script to Check your Work
+
+Although you are being asked to create the directory structure, you might have made some mistakes.
+
+For example:
+* Forgetting to create a directory.
+* Making syntax errors (eg. spelling or mixing up character case)
+* Not creating subdirectories within specified directories.
+
+To check for mistakes, a shell script has been created to check your work. If the checking shell script detects an error, then it will provide feedback and offer constructive feedback on how to fix that problem so you can re-run the checking shell scripts until your work is correct.
+
+### Perform the Following Steps:
+
+1. Make certain that your current directory is your home directory.
+1. Issue the following Linux command to run a checking script: `~uli101/week2-check-1`
+1. If you encounter errors, then view the feedback to make corrections, and then re-run the checking script. If you receive a congratulation message that there are no errors, then proceed to the next part.
