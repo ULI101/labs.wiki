@@ -75,9 +75,9 @@ You will be creating the following directory structure within your home director
 
 For example, if your Seneca user ID was _mkhan_ then you would display the pathname /home/your-seneca-id as: _/home/mkhan_
 
-1. Login to your matrix account (you should know how to do this from performing [Tutorial 1 INVESTIGATION 1](https://wiki.cdot.senecacollege.ca/wiki/Tutorial_1:_Using_Your_Matrix_Server_Account#INVESTIGATION_1:_ACCESSING_YOUR_MATRIX_LINUX_ACCOUNT)]).
+1. Login to your matrix account (you should know how to do this from performing [Tutorial 1 INVESTIGATION 1](https://wiki.cdot.senecacollege.ca/wiki/Tutorial_1:_Using_Your_Matrix_Server_Account#INVESTIGATION_1:_ACCESSING_YOUR_MATRIX_LINUX_ACCOUNT).
 
-1. Issue a command to confirm that you are located in your home directory (you should know how to do this from performing [[Tutorial 1 INVESTIGATION 2](https://wiki.cdot.senecacollege.ca/wiki/Tutorial_1:_Using_Your_Matrix_Server_Account#INVESTIGATION_2:_USING_THE_LINUX_SHELL)]
+1. Issue a command to confirm that you are located in your home directory (you should know how to do this from performing [Tutorial 1 INVESTIGATION 2](https://wiki.cdot.senecacollege.ca/wiki/Tutorial_1:_Using_Your_Matrix_Server_Account#INVESTIGATION_2:_USING_THE_LINUX_SHELL).
 
 1. Issue the following Linux command: `mkdir /home/your-seneca-id/uli101xx` (remember: use your Seneca username instead of "your-seneca-id") _NOTE: You should always confirm that you have created a directory. This can be done by issuing the ls command._
 
