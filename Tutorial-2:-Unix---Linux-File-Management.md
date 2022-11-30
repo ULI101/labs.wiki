@@ -16,7 +16,11 @@
 To better organize files (eg. text, images, documents, spreadsheets, programs) within your Matrix account, they should be stored in directories. To further organize many files, directories
 may contain sub-directories.
 
+![](/images/Directory-structure-1.png)
 
+[[/images/Directory-structure-1.png|ALT TEXT]]
+
+![This is an image](/images/Directory-structure-1.png)
 
 The Unix/Linux file system is hierarchical, like other operating systems such as Windows, Mac OSX, etc. In Unix / Linux (as opposed to MS Windows), there are no drive letters (such as C:, or D:).
 All files and directories appear under a single ancestor directory called the "root directory".
